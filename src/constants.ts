@@ -1,0 +1,98 @@
+import { Subject } from './types';
+
+export const SYLLABUS: Subject[] = [
+  {
+    id: 'science',
+    title: 'Science',
+    chapters: [
+      { id: 'sci-1', title: 'Chemical Reactions and Equations', completed: false },
+      { id: 'sci-2', title: 'Acids, Bases and Salts', completed: false },
+      { id: 'sci-3', title: 'Metals and Non-metals', completed: false },
+      { id: 'sci-4', title: 'Carbon and its Compounds', completed: false },
+      { id: 'sci-5', title: 'Life Processes', completed: false },
+      { id: 'sci-6', title: 'Control and Coordination', completed: false },
+      { id: 'sci-7', title: 'Light - Reflection and Refraction', completed: false },
+      { id: 'sci-8', title: 'Electricity', completed: false },
+    ],
+  },
+  {
+    id: 'math',
+    title: 'Mathematics',
+    chapters: [
+      { id: 'math-1', title: 'Real Numbers', completed: false },
+      { id: 'math-2', title: 'Polynomials', completed: false },
+      { id: 'math-3', title: 'Arithmetic Progressions', completed: false },
+      { id: 'math-4', title: 'Triangles', completed: false },
+      { id: 'math-5', title: 'Coordinate Geometry', completed: false },
+      { id: 'math-6', title: 'Quadratic Equations', completed: false },
+      { id: 'math-7', title: 'Introduction to Trigonometry', completed: false },
+      { id: 'math-8', title: 'Some Applications of Trigonometry', completed: false },
+      { id: 'math-9', title: 'Circles', completed: false },
+      { id: 'math-10', title: 'Constructions', completed: false },
+      { id: 'math-11', title: 'Areas Related to Circles', completed: false },
+      { id: 'math-12', title: 'Surface Areas and Volumes', completed: false },
+      { id: 'math-13', title: 'Statistics', completed: false },
+      { id: 'math-14', title: 'Probability', completed: false },
+    ],
+  },
+  {
+    id: 'social',
+    title: 'Social Studies',
+    chapters: [
+      { id: 'soc-1', title: 'Advent of Europeans to India', completed: false },
+      { id: 'soc-2', title: 'The Extension of British Rule', completed: false },
+      { id: 'soc-3', title: 'Indian Constitution', completed: false },
+      { id: 'soc-4', title: 'Consumer Education and Protection', completed: false },
+      { id: 'soc-5', title: 'Indian Geography - Physiography', completed: false },
+      { id: 'soc-6', title: 'Indian Soils', completed: false },
+    ],
+  },
+];
+
+export const MOCK_QUESTIONS = [
+  {
+    id: 'q1',
+    subjectId: 'science',
+    chapterId: 'sci-1',
+    question: 'In a chemical reaction, what is the substances called that are present before the reaction?',
+    options: ['Products', 'Reactants', 'Catalysts', 'Precipitates'],
+    correctAnswer: 1,
+    explanation: 'Reactants are the starting substances in a chemical reaction.',
+  },
+  {
+    id: 'q2',
+    subjectId: 'math',
+    chapterId: 'math-1',
+    question: 'The HCF of two numbers is 13 and their LCM is 182. If one number is 26, find the other number.',
+    options: ['81', '71', '91', '101'],
+    correctAnswer: 2,
+    explanation: 'HCF × LCM = Product of two numbers. (13 × 182) / 26 = 91.',
+  },
+  {
+    id: 'q3',
+    subjectId: 'science',
+    chapterId: 'sci-2',
+    question: 'Which acid is present in Tamarind?',
+    options: ['Citric Acid', 'Acetic Acid', 'Tartaric Acid', 'Oxalic Acid'],
+    correctAnswer: 2,
+    explanation: 'Tamarind contains tartaric acid, which gives it its sour taste.',
+  },
+  {
+    id: 'q4',
+    subjectId: 'social',
+    chapterId: 'soc-3',
+    question: 'The Indian Constitution was adopted on which date?',
+    options: ['August 15, 1947', 'January 26, 1950', 'November 26, 1949', 'October 2, 1948'],
+    correctAnswer: 2,
+    explanation: 'The Constitution was adopted by the Constituent Assembly on Nov 26, 1949 and came into effect on Jan 26, 1950.',
+  },
+  {
+    id: 'q5',
+    subjectId: 'science',
+    chapterId: 'sci-8',
+    question: 'What is the SI unit of electric power?',
+    options: ['Joule', 'Watt', 'Ampere', 'Ohm'],
+    correctAnswer: 1,
+    explanation: 'The SI unit of electric power is the Watt (W).',
+  },
+];
